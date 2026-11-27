@@ -1,0 +1,10 @@
+[
+{"id":1,"brand":"BMW","model":"M3 Competition","type":"Sedan","fuel":"Petrol","hp":503,"zero100":3.5,"top":250,"price":15000000,"image":"images/bmw-m3.jpg"},
+{"id":2,"brand":"BMW","model":"i7 xDrive60","type":"Sedan","fuel":"Electric","hp":544,"zero100":4.7,"top":240,"price":20000000,"image":"images/bmw-i7.jpg"},
+{"id":3,"brand":"Audi","model":"RS e-tron GT","type":"Coupe","fuel":"Electric","hp":637,"zero100":3.3,"top":250,"price":19500000,"image":"images/audi-rs-etron-gt.jpg"},
+{"id":4,"brand":"Audi","model":"Q8 55 TFSI","type":"SUV","fuel":"Petrol","hp":340,"zero100":5.6,"top":250,"price":12000000,"image":"images/audi-q8.jpg"},
+{"id":5,"brand":"Porsche","model":"911 Carrera S","type":"Coupe","fuel":"Petrol","hp":443,"zero100":3.5,"top":308,"price":20000000,"image":"images/porsche-911.jpg"},
+{"id":6,"brand":"Porsche","model":"Taycan 4S","type":"Sedan","fuel":"Electric","hp":530,"zero100":4.0,"top":250,"price":16000000,"image":"images/porsche-taycan.jpg"},
+{"id":7,"brand":"Volkswagen","model":"Golf GTI","type":"Hatchback","fuel":"Petrol","hp":265,"zero100":5.9,"top":250,"price":5300000,"image":"images/vw-golf-gti.jpg"},
+{"id":8,"brand":"Volkswagen","model":"Tiguan R-Line","type":"SUV","fuel":"Petrol","hp":187,"zero100":8.0,"top":205,"price":4900000,"image":"images/vw-tiguan.jpg"}
+]

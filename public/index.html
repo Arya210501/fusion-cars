@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FUSION CARS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">FUSION<span>CARS</span></div>
+  <nav><a href="#cars">Cars</a><a href="#services">Services</a><a href="#track">Track order</a></nav>
+</header>
+
+<section class="hero">
+  <h1>German engineering, delivered.</h1>
+  <p>BMW, Audi, Porsche and Volkswagen. Pre-order your next car, book a service, or arrange a test drive.</p>
+  <a class="btn" href="#cars">Explore cars</a>
+</section>
+
+<section id="cars">
+  <div class="bar">
+    <div id="brands" class="chips"></div>
+    <input id="q" type="search" placeholder="Search model" aria-label="Search model">
+    <select id="sort" aria-label="Sort">
+      <option value="">Sort: Featured</option>
+      <option value="pa">Price: low to high</option>
+      <option value="pd">Price: high to low</option>
+      <option value="hp">Most powerful</option>
+    </select>
+  </div>
+  <div id="grid" class="grid"></div>
+</section>
+
+<section id="services"><h2>Service centre</h2><div id="svc" class="grid"></div></section>
+
+<section id="track" class="news">
+  <span class="eyebrow">Client portal</span>
+  <h2>Follow your car's journey</h2>
+  <p class="lede">Enter your reference and email to see exactly where your pre-order or service booking stands.</p>
+  <form id="tf" class="inl">
+    <input id="tr" required placeholder="Reference, e.g. PRE1A2B3C">
+    <input id="te" type="email" required placeholder="Email used to order">
+    <button class="btn">Check status</button>
+  </form>
+  <p class="trust">🔒 Private and secure.Only you can view your status</p>
+  <div id="tm" role="status"></div>
+</section>
+
+<section class="news" id="club">
+  <span class="eyebrow">The Inner Circle</span>
+  <h2>Be first to know</h2>
+  <p class="lede">Early access to new arrivals, limited allocations and private previews.</p>
+  <form id="nf" class="inl">
+    <input type="email" id="ne" required placeholder="Email address">
+    <button class="btn">Join the list</button>
+  </form>
+  <p class="trust">One considered email a month. Unsubscribe anytime.</p>
+  <p id="nm" role="status"></p>
+</section>
+
+<footer>© 2026 FUSION CARS. Demo. Prices are indicative figures in ₹. Brand names belong to their owners.</footer>
+
+<div id="ov" class="ov">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="x" id="cl" aria-label="Close">×</button>
+    <div id="mb"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

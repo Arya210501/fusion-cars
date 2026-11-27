@@ -1,0 +1,18 @@
+[
+  {
+    "id": "SVC809238",
+    "name": "Arya Gautam",
+    "email": "aryagautam2105@gmail.com",
+    "phone": "9234678645",
+    "city": "Bokaro Steel City, Jharkhand, India",
+    "serviceId": 2,
+    "service": "Detailing and ceramic coat",
+    "carModel": "Porsche911",
+    "date": "2026-12-03",
+    "notes": "",
+    "amount": 65000,
+    "status": "confirmed",
+    "at": "2026-11-26T13:12:55.952Z",
+    "paidAt": "2026-11-26T13:13:03.556Z"
+  }
+]

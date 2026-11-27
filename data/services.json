@@ -1,0 +1,7 @@
+[
+{"id":1,"name":"Periodic service","desc":"Oil, filters, 60-point inspection and software check.","price":18000,"duration":"4 hours"},
+{"id":2,"name":"Detailing and ceramic coat","desc":"Full paint correction with a 5-year ceramic coating.","price":65000,"duration":"2 days"},
+{"id":3,"name":"Tyres and alignment","desc":"Tyre fitting, balancing and 4-wheel laser alignment.","price":9000,"duration":"2 hours"},
+{"id":4,"name":"EV battery health check","desc":"Cell balance report, charge port and cooling system test.","price":6000,"duration":"1.5 hours"},
+{"id":5,"name":"Brake overhaul","desc":"Pads, discs, fluid flush and road test.","price":32000,"duration":"5 hours"}
+]
